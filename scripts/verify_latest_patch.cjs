@@ -6,10 +6,10 @@ const values=(id,slot)=>data('en/'+id+'.json').details.skills[slot].rows.map(r=>
 async function main(){
  for(const language of ['ko','en']){
   const prefix=language==='en'?'en/':'',index=data(prefix+'index.json'),found={};
-  assert.equal(index.meta.patch,'26.23');assert.equal(index.meta.version,'16.23.1');assert.deepEqual(index.meta.failures,[]);
+  assert.equal(index.meta.patch,'26.24');assert.equal(index.meta.version,'16.24.1');assert.deepEqual(index.meta.failures,[]);
   for(const champion of index.champions){
    const c=data(prefix+champion.id+'.json'),entries=c.history.filter(h=>h.patch==='26.21');
-   if(entries.length){assert.equal(entries.length,champion.id==='Varus'?2:1,champion.id+' latest entries');found[champion.id]=entries.reduce((n,h)=>n+h.changes.length,0);assert(['26.23','26.22','26.21'].includes(c.history[0].patch));}
+   if(entries.length){assert.equal(entries.length,champion.id==='Varus'?2:1,champion.id+' latest entries');found[champion.id]=entries.reduce((n,h)=>n+h.changes.length,0);assert(['26.24','26.23','26.22','26.21'].includes(c.history[0].patch));}
    assert.equal(c.details.version,index.meta.version);assert.equal(c.details.patch,index.meta.patch);assert.deepEqual(Object.keys(c.details.skills).sort(),['E','P','Q','R','W']);
    for(const [slot,skill] of Object.entries(c.details.skills))for(const row of skill.rows){assert(row.attribute&&row.value,champion.id+slot);if(row.provenance!=='baseline')assert(row.sources.length,champion.id+slot+' source');}
   }
@@ -42,18 +42,39 @@ async function main(){
    }
   }
   const patch23 = {Annie:3,Azir:2,Bard:1,Ezreal:2,Galio:1,Gnar:2,KSante:3,Leblanc:1,MasterYi:2,Mel:4,Syndra:2,Velkoz:1,Vi:1};
-  const recorded23 = {};
-  for (const entry of index.champions) {
-   const c = data(prefix+entry.id+'.json');
-   const events = c.history.filter(h=>h.patch==='26.23');
-   if (!events.length) continue;
-   assert.equal(events.length,1);
-   assert.equal(events[0],c.history[0]);
-   assert.equal(events[0].date,'2026-11-17');
-   assert.equal(entry.latestPatch,'26.23');
-   recorded23[c.id]=events[0].changes.length;
+  const patch24 = {Akshan:4,Briar:3,Darius:2,Ekko:2,Ivern:3,Kaisa:3,Kennen:4,Leona:1,Neeko:3,Nocturne:3,Rumble:2,Ryze:2,Shaco:3,Vayne:1,MonkeyKing:2,Xayah:1,Ziggs:2};
+  for (const [patch,date,counts] of [['26.23','2026-11-17',patch23],['26.24','2026-12-08',patch24]]) {
+   const recorded = {};
+   for (const entry of index.champions) {
+    const c = data(prefix+entry.id+'.json');
+    const events = c.history.filter(h=>h.patch===patch);
+    if (!events.length) continue;
+    assert.equal(events.length,1);
+    assert.equal(events[0].date,date);
+    if (patch===index.meta.patch) {
+     assert.equal(events[0],c.history[0]);
+     assert.equal(entry.latestPatch,patch);
+    }
+    recorded[c.id]=events[0].changes.length;
+   }
+   assert.deepEqual(recorded,counts);
   }
-  assert.deepEqual(recorded23,patch23);
+  await page.select('Neeko');
+  assert(page.$('#statDetails').textContent.includes((language==='ko'?'공격 속도 계수':'Attack speed ratio')+' 0.7'));
+  for(const [id,ad] of [['Nocturne',113],['Xayah',111]]) {
+   await page.select(id);
+   page.$('#level').value=18;
+   page.$('#level').dispatchEvent(new page.w.Event('input'));
+   assert.equal(page.$('[data-stat="attackdamage"] .stat-value').textContent,String(ad));
+  }
+  await page.select('Darius');
+  const bleed=page.$('article[data-skill="P"]').textContent;
+  for(const ratio of ['25%','125%','6.25%','31.25%'])assert(bleed.includes(ratio));
+  assert(!bleed.includes('150%'));
+  await page.select('Kaisa');
+  assert.match(page.$('article[data-skill="Q"]').textContent,/131.25 \/ 187.5 \/ 243.75 \/ 300 \/ 356.25/);
+  await page.select('MonkeyKing');
+  assert.match(page.$('article[data-skill="R"] .spell-meta').textContent,/130\/120\/110/);
   await page.select('Azir');
   assert.equal(page.$$('.stat-value').at(-1).textContent,'550');
   assert.match(page.$('article[data-skill="W"]').textContent,/67%/);
@@ -119,6 +140,6 @@ async function main(){
  assert.equal(data('en/Viego.json').details.skills.R.rows.find(r=>r.attribute==='Base AD damage').provenance,'derived');
  assert.match(values('Viktor','R'),/270% AP/);
  assert.match(values('Locke','Q'),/63 \/ 92.4 \/ 121.8 \/ 151.2 \/ 180.6/);
- console.log('PASS: 26.23 13 champions, 25 changes; 26.22 14 champions, 44 changes; release kits; Mel cost conflict; 173 champions / 865 skills in KO+EN; 26.21 58 changes including October 22 hotfix; independent damage fixtures; clean skill cards; Darius/stat conflicts; rework gaps; expanded values and range placeholders.');
+ console.log('PASS: 26.24 17 champions and 41 changes; 26.23 13 champions, 25 changes; 26.22 14 champions, 44 changes; release kits; Mel cost conflict; 173 champions / 865 skills in KO+EN; 26.21 58 changes including October 22 hotfix; independent damage fixtures; clean skill cards; Darius/stat conflicts; rework gaps; expanded values and range placeholders.');
 }
 main().catch(e=>{console.error(e);process.exitCode=1}).finally(closeAll);

@@ -1,0 +1,870 @@
+{
+  "Akshan": {
+    "E": {
+      "drop": [
+        "Physical Damage per Shot"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "탄환당 물리 피해량",
+            "en": "Physical Damage per Shot"
+          },
+          "value": {
+            "ko": "(12 / 21 / 30 / 39 / 48 + 총 공격력의 25%) × (1 + 추가 공격 속도 100%당 0.3)",
+            "en": "(12 / 21 / 30 / 39 / 48 + 25% total AD) × (1 + 0.3 per 100% bonus attack speed)"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-akshan"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "적중 시·공격 시 효과 피해량",
+            "en": "On-hit and on-attack damage"
+          },
+          "value": {
+            "ko": "30% (루난의 허리케인에도 적용)",
+            "en": "30% (including Runaan’s Hurricane)"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-akshan"
+            }
+          ]
+        }
+      ]
+    },
+    "R": {
+      "drop": [],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "탄환당 적중 시·공격 시 효과 피해량",
+            "en": "On-hit and on-attack damage per bullet"
+          },
+          "value": {
+            "ko": "30%",
+            "en": "30%"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-akshan"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Briar": {
+    "Q": {
+      "drop": [
+        "Physical Damage"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "물리 피해량",
+            "en": "Physical Damage"
+          },
+          "value": {
+            "ko": "60 / 85 / 110 / 135 / 160 + 추가 공격력의 60% + 60% AP",
+            "en": "60 / 85 / 110 / 135 / 160 + 60% bonus AD + 60% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-briar"
+            }
+          ]
+        }
+      ]
+    },
+    "E": {
+      "drop": [
+        "Bonus Magic Damage",
+        "Total Magic Damage"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "지형 충돌 추가 피해량",
+            "en": "Bonus damage on hitting terrain"
+          },
+          "value": {
+            "ko": "120 / 185 / 250 / 315 / 380 + 추가 공격력의 200% + 240% AP",
+            "en": "120 / 185 / 250 / 315 / 380 + 200% bonus AD + 240% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-briar"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "최대 충전 후 지형 충돌 시 총 피해량",
+            "en": "Total damage with terrain collision"
+          },
+          "value": {
+            "ko": "200 / 300 / 400 / 500 / 600 + 추가 공격력의 300% + 340% AP",
+            "en": "200 / 300 / 400 / 500 / 600 + 300% bonus AD + 340% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-briar"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Darius": {
+    "P": {
+      "drop": [],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "5초간 중첩당 출혈 피해",
+            "en": "Bleed per stack over 5 seconds"
+          },
+          "value": {
+            "ko": "13~30 (레벨에 따라) + 추가 공격력의 25%",
+            "en": "13–30 (by level) + 25% bonus AD"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-darius"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "5초간 5중첩 출혈 피해",
+            "en": "Bleed at 5 stacks over 5 seconds"
+          },
+          "value": {
+            "ko": "65~150 (레벨에 따라) + 추가 공격력의 125%",
+            "en": "65–150 (by level) + 125% bonus AD"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-darius"
+            }
+          ]
+        }
+      ],
+      "effects": {
+        "ko": [
+          "기본 지속 효과: 피해를 입히는 기본 공격과 스킬이 적에게 5초 동안 과다출혈을 적용합니다. 다시 적용하면 지속시간이 갱신되며 최대 5회 중첩됩니다.",
+          "출혈은 1.25초마다 물리 피해를 입힙니다. 매회 1중첩은 3.25~7.5 + 추가 공격력의 6.25%, 5중첩은 16.25~37.5 + 추가 공격력의 31.25%입니다. 기본 피해는 챔피언 레벨에 따라 증가합니다.",
+          "녹서스의 단두대(R)로 챔피언을 처치하거나 적 챔피언에게 과다출혈을 5중첩 적용하면, 5초 동안 녹서스의 힘으로 강화됩니다.",
+          "녹서스의 힘: 추가 공격력을 30~230(레벨에 따라) 얻고, 과다출혈을 적용할 때 즉시 5중첩을 적용합니다."
+        ],
+        "en": [
+          "Innate: Darius' damaging basic attacks and abilities apply a stack of Hemorrhage to enemies for 5 seconds, refreshing on subsequent applications and stacking up to 5 times.",
+          "Bleed deals physical damage every 1.25 seconds. Each tick deals 3.25–7.5 + 6.25% bonus AD at 1 stack or 16.25–37.5 + 31.25% bonus AD at 5 stacks. Base damage scales with champion level.",
+          "When Darius kills a champion with Noxian Guillotine, or applies 5 stacks on an enemy champion, he becomes empowered with Noxian Might for 5 seconds.",
+          "Noxian Might: Darius gains 30 : 230 (based on level) bonus attack damage and instantly applies 5 Hemorrhage stacks through his usual means."
+        ]
+      }
+    }
+  },
+  "Ivern": {
+    "Q": {
+      "drop": [
+        "Magic Damage"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "마법 피해량",
+            "en": "Magic Damage"
+          },
+          "value": {
+            "ko": "80 / 125 / 170 / 215 / 260 + 80% AP",
+            "en": "80 / 125 / 170 / 215 / 260 + 80% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-ivern"
+            }
+          ]
+        }
+      ]
+    },
+    "W": {
+      "drop": [
+        "Bonus Magic Damage"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "아이번의 적중 시 추가 마법 피해",
+            "en": "Ivern on-hit damage"
+          },
+          "value": {
+            "ko": "20 / 30 / 40 / 50 / 60 + 30% AP",
+            "en": "20 / 30 / 40 / 50 / 60 + 30% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-ivern"
+            }
+          ]
+        }
+      ]
+    },
+    "E": {
+      "drop": [
+        "Shield Strength"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "보호막 흡수량",
+            "en": "Shield Strength"
+          },
+          "value": {
+            "ko": "75 / 110 / 145 / 180 / 215 + 60% AP",
+            "en": "75 / 110 / 145 / 180 / 215 + 60% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-ivern"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Kaisa": {
+    "Q": {
+      "drop": [
+        "Physical Damage Per Missile",
+        "Total Single-Target Damage",
+        "Total Evolved Single-Target Damage",
+        "Reduced Damage Per Missile"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "투사체 1발 물리 피해량",
+            "en": "Physical Damage Per Missile"
+          },
+          "value": {
+            "ko": "35 / 50 / 65 / 80 / 95 + 추가 공격력의 55% + 15% AP",
+            "en": "35 / 50 / 65 / 80 / 95 + 55% bonus AD + 15% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-kaisa"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "진화 전 단일 대상 최대 피해량",
+            "en": "Total Single-Target Damage"
+          },
+          "value": {
+            "ko": "78.75 / 112.5 / 146.25 / 180 / 213.75 + 추가 공격력의 123.75% + 33.75% AP",
+            "en": "78.75 / 112.5 / 146.25 / 180 / 213.75 + 123.75% bonus AD + 33.75% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-kaisa"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "진화 후 단일 대상 최대 피해량",
+            "en": "Total Evolved Single-Target Damage"
+          },
+          "value": {
+            "ko": "131.25 / 187.5 / 243.75 / 300 / 356.25 + 추가 공격력의 206.25% + 56.25% AP",
+            "en": "131.25 / 187.5 / 243.75 / 300 / 356.25 + 206.25% bonus AD + 56.25% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-kaisa"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "같은 대상 후속 투사체당 피해량",
+            "en": "Reduced Damage Per Missile"
+          },
+          "value": {
+            "ko": "8.75 / 12.5 / 16.25 / 20 / 23.75 + 추가 공격력의 13.75% + 3.75% AP",
+            "en": "8.75 / 12.5 / 16.25 / 20 / 23.75 + 13.75% bonus AD + 3.75% AP"
+          },
+          "provenance": "derived",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-kaisa"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Kennen": {
+    "E": {
+      "drop": [
+        "Bonus Attack Speed",
+        "Critical strike attack-speed extension"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "추가 공격 속도",
+            "en": "Bonus Attack Speed"
+          },
+          "value": {
+            "ko": "50 / 65 / 80 / 95 / 110%",
+            "en": "50 / 65 / 80 / 95 / 110%"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-kennen"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "공격 속도 지속시간",
+            "en": "Attack speed duration"
+          },
+          "value": {
+            "ko": "5초",
+            "en": "5 seconds"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-kennen"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "치명타 시 공격 속도 지속시간 연장",
+            "en": "Critical strike attack-speed extension"
+          },
+          "value": {
+            "ko": "치명타마다 1초 연장 (남은 시간 최대 5초)",
+            "en": "Each critical strike adds 1 second, up to 5 seconds remaining"
+          },
+          "provenance": "derived",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-kennen"
+            }
+          ]
+        }
+      ]
+    },
+    "R": {
+      "drop": [
+        "Magic Damage Per Bolt",
+        "Total Single-Target Damage"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "첫 타격 마법 피해량",
+            "en": "Magic Damage Per Bolt"
+          },
+          "value": {
+            "ko": "50 / 85 / 120 + 25% AP",
+            "en": "50 / 85 / 120 + 25% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-kennen"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "단일 대상 최대 피해량",
+            "en": "Total Single-Target Damage"
+          },
+          "value": {
+            "ko": "375 / 637.5 / 900 + 187.5% AP",
+            "en": "375 / 637.5 / 900 + 187.5% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-kennen"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Neeko": {
+    "W": {
+      "drop": [
+        "Bonus Magic Damage"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "적중 시 추가 마법 피해량",
+            "en": "Bonus Magic Damage"
+          },
+          "value": {
+            "ko": "30 / 65 / 100 / 135 / 170 + 60% AP + 추가 공격력의 30%",
+            "en": "30 / 65 / 100 / 135 / 170 + 60% AP + 30% bonus AD"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-neeko"
+            }
+          ]
+        }
+      ]
+    },
+    "E": {
+      "drop": [
+        "Root Duration"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "기본 속박 지속시간",
+            "en": "Root Duration"
+          },
+          "value": {
+            "ko": "0.9 / 1.1 / 1.3 / 1.5 / 1.7초",
+            "en": "0.9 / 1.1 / 1.3 / 1.5 / 1.7 seconds"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-neeko"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Rumble": {
+    "R": {
+      "drop": [
+        "Magic Damage Per Tick",
+        "Maximum Magic Damage",
+        "Magic damage per second"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "0.25초당 마법 피해량",
+            "en": "Magic Damage Per Tick"
+          },
+          "value": {
+            "ko": "30 / 50 / 70 + 12% AP",
+            "en": "30 / 50 / 70 + 12% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-rumble"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "최대 마법 피해량",
+            "en": "Maximum Magic Damage"
+          },
+          "value": {
+            "ko": "600 / 1000 / 1400 + 240% AP",
+            "en": "600 / 1000 / 1400 + 240% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-rumble"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "초당 마법 피해량",
+            "en": "Magic damage per second"
+          },
+          "value": {
+            "ko": "120 / 200 / 280 + 48% AP",
+            "en": "120 / 200 / 280 + 48% AP"
+          },
+          "provenance": "derived",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-rumble"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Ryze": {
+    "Q": {
+      "drop": [
+        "Magic Damage"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "마법 피해량",
+            "en": "Magic Damage"
+          },
+          "value": {
+            "ko": "75 / 95 / 115 / 135 / 155 + 60% AP + 추가 마나의 2%",
+            "en": "75 / 95 / 115 / 135 / 155 + 60% AP + 2% bonus mana"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-ryze"
+            }
+          ]
+        }
+      ]
+    },
+    "E": {
+      "drop": [
+        "Magic Damage"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "마법 피해량",
+            "en": "Magic Damage"
+          },
+          "value": {
+            "ko": "60 / 90 / 120 / 150 / 180 + 60% AP + 추가 마나의 2%",
+            "en": "60 / 90 / 120 / 150 / 180 + 60% AP + 2% bonus mana"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-ryze"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Shaco": {
+    "P": {
+      "drop": [],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "양날 독 후방 적중 추가 피해",
+            "en": "Two-Shiv Poison backstab bonus"
+          },
+          "value": {
+            "ko": "15~30 (레벨에 따라) + 주문력의 10% + 추가 공격력의 10%",
+            "en": "15–30 (by level) + 10% AP + 10% bonus AD"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-shaco"
+            }
+          ]
+        }
+      ]
+    },
+    "E": {
+      "drop": [],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "양날 독 후방 적중 추가 피해",
+            "en": "Two-Shiv Poison backstab bonus"
+          },
+          "value": {
+            "ko": "15~30 (레벨에 따라) + 주문력의 10% + 추가 공격력의 10%",
+            "en": "15–30 (by level) + 10% AP + 10% bonus AD"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-shaco"
+            }
+          ]
+        }
+      ]
+    },
+    "W": {
+      "drop": [
+        "Magic Damage",
+        "Increased Damage",
+        "Total Monster Damage",
+        "Increased Monster Damage"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "다수 대상 마법 피해량",
+            "en": "Magic Damage"
+          },
+          "value": {
+            "ko": "10 / 15 / 20 / 25 / 30 + 10% AP",
+            "en": "10 / 15 / 20 / 25 / 30 + 10% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-shaco"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "단일 대상 마법 피해량",
+            "en": "Increased Damage"
+          },
+          "value": {
+            "ko": "25 / 40 / 55 / 70 / 85 + 15% AP",
+            "en": "25 / 40 / 55 / 70 / 85 + 15% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-shaco"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "다수 몬스터 대상 피해량",
+            "en": "Total Monster Damage"
+          },
+          "value": {
+            "ko": "30 / 50 / 70 / 90 / 110 + 10% AP",
+            "en": "30 / 50 / 70 / 90 / 110 + 10% AP"
+          },
+          "provenance": "derived",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-shaco"
+            }
+          ]
+        },
+        {
+          "attribute": {
+            "ko": "단일 몬스터 대상 피해량",
+            "en": "Increased Monster Damage"
+          },
+          "value": {
+            "ko": "45 / 75 / 105 / 135 / 165 + 15% AP",
+            "en": "45 / 75 / 105 / 135 / 165 + 15% AP"
+          },
+          "provenance": "derived",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-shaco"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Vayne": {
+    "Q": {
+      "drop": [
+        "Bonus Physical Damage"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "추가 물리 피해량",
+            "en": "Bonus Physical Damage"
+          },
+          "value": {
+            "ko": "85 / 95 / 105 / 115 / 125% AD + 50% AP",
+            "en": "85 / 95 / 105 / 115 / 125% AD + 50% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-vayne"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "MonkeyKing": {
+    "W": {
+      "drop": [
+        "Clone Outgoing Damage"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "분신 피해량",
+            "en": "Clone Outgoing Damage"
+          },
+          "value": {
+            "ko": "35 / 40 / 45 / 50 / 55%",
+            "en": "35 / 40 / 45 / 50 / 55%"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-wukong"
+            }
+          ]
+        }
+      ]
+    },
+    "R": {
+      "drop": [],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "재사용 대기시간",
+            "en": "Cooldown"
+          },
+          "value": {
+            "ko": "130 / 120 / 110초",
+            "en": "130 / 120 / 110 seconds"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-wukong"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Ziggs": {
+    "W": {
+      "drop": [
+        "Magic Damage"
+      ],
+      "rows": [
+        {
+          "attribute": {
+            "ko": "마법 피해량",
+            "en": "Magic Damage"
+          },
+          "value": {
+            "ko": "70 / 115 / 160 / 205 / 250 + 50% AP",
+            "en": "70 / 115 / 160 / 205 / 250 + 50% AP"
+          },
+          "provenance": "patch",
+          "sources": [
+            {
+              "patch": "26.24",
+              "date": "2026-12-08",
+              "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/#patch-ziggs"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -12,7 +12,7 @@ from reconcile_stats import reconcile_stats
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'dist/data'
 REVIEWS = ROOT / 'scripts/reconciled'
-VERSION, PATCH, REVIEW_DATE = '16.23.1', '26.23', '2026-11-21'
+VERSION, PATCH, REVIEW_DATE = '16.24.1', '26.24', '2026-12-09'
 
 
 def read(path):
@@ -125,7 +125,8 @@ def main():
     apply_review(profiles, '26.22')
     apply_release_sources(profiles)
     apply_card_text(profiles)
-    apply_review(profiles, '26.23')
+    for patch in ('26.23', PATCH):
+        apply_review(profiles, patch)
     distances = read(REVIEWS / 'spell-distances.json')
     if distances['patch'] != PATCH:
         raise ValueError('Review spell distances for the new patch before publishing')
@@ -157,7 +158,7 @@ def main():
             path = DATA / (prefix + champion + '.json')
             d = read(path)
             skills = {}
-            reviewed_notes = {h['patch']: h['url'] for h in d['history'] if h['patch'] in ('26.22', '26.23') and not h.get('isHotfix')}
+            reviewed_notes = {h['patch']: h['url'] for h in d['history'] if h['patch'] in ('26.22', '26.23', PATCH) and not h.get('isHotfix')}
             def local_sources(sources):
                 # Use the matching article in the display language. Leave historical
                 # source-language corrections (such as Elise Q in Korean) intact.

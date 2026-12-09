@@ -13,7 +13,7 @@ BASE = {
     'attack speed': 'attackspeed', 'as': 'attackspeed',
     'move speed': 'movespeed', 'movement speed': 'movespeed',
     'health regeneration': 'hpregen', 'health regen': 'hpregen',
-    'health per 5': 'hpregen', 'mana regeneration': 'mpregen',
+    'health per 5': 'hpregen', 'health regeneration per 5': 'hpregen', 'mana regeneration': 'mpregen',
     'mana regen': 'mpregen', 'attack speed ratio': 'attackspeedratio',
 }
 
